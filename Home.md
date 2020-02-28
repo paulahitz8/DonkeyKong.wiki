@@ -27,7 +27,7 @@ Irene Hernández ([ihedud](https://github.com/ihedud))
 
 3. Design
 
-4. UI
+4. [UI](https://github.com/paulahitz8/Project-1/wiki/UI)
 
 5. Audio
 
