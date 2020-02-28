@@ -19,12 +19,24 @@ Adrià Belmonte ([croaco](https://github.com/croaco))
 Irene Hernández ([ihedud](https://github.com/ihedud))
 
 
+## *Index*
+
+1. Home page
+
+2. General analysis
+
+3. Design
+
+4. UI
+
+5. Audio
+
+6. Art
+
 
 ## *Team photo*
 
 [Our team photo]
-
-
 
 ![CAT](https://image.winudf.com/v2/image/Y29tLkhEV2FsbHBhcGVyLmN1dGVjYXRjX3NjcmVlbl83XzE1MjQzNzk3MDNfMDMw/screen-7.jpg?fakeurl=1&type=.jpg)
 
