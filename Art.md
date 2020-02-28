@@ -1,7 +1,7 @@
 ## *Mood Analysis*
 
 
-### *Concept Art*
+### Concept Art
 
 Donkey Kong:
 
@@ -26,7 +26,7 @@ Pauline:
 
 ## *Sprites*
 | Image  | Name |
-| ------------- | ------------- |
+| :---: | :---: |
 | ![M](https://www.mariowiki.com/images/b/bf/DKAMarioSprite.png)  | Mario  |
 | ![L](https://www.mariowiki.com/images/8/8b/DKAPaulineSprite.png)  | Lady |
 | ![DK](https://www.mariowiki.com/images/e/e4/Dk1.gif)  | Donkey Kong |
@@ -44,6 +44,6 @@ Pauline:
 
 
 ## *Level Art*
-***
-
-***
+### Concept Art
+### Concept Art
+### Concept Art
