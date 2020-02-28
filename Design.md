@@ -16,7 +16,27 @@ The game is divided into four different one-screen stages. Each represents 25 me
 
 4. Level 4: 100m — Jumpman/Mario must remove eight rivets, which support Donkey Kong. The fireballs remain the primary obstacle. Removing the final rivet causes Donkey Kong to fall and the hero to be reunited with the Lady/Pauline. This is the final screen of each level. Players refer to this screen as "Rivets".
 
+
 These screens combine to form levels, which become progressively harder. For example, Donkey Kong begins to hurl barrels more rapidly and sometimes diagonally, and fireballs get quicker. The victory music alternates between levels 1 and 2. The 22nd level is unofficially known as the kill screen due to an error in the game's programming that kills Jumpman after a few seconds, effectively ending the game. With its four unique levels, Donkey Kong was the most complex video game at the time of its release, and only the second game to feature multiple levels.
+
+| Image  | Name | Type | Information |
+| :---: | :---: | :---: | :---: | 
+| ![M](https://www.mariowiki.com/images/b/bf/DKAMarioSprite.png)  | Mario  | Character | Protagonist of the game. Alternate name is Jumpan |
+| ![L](https://www.mariowiki.com/images/8/8b/DKAPaulineSprite.png)  | Lady | Character | Damsel in distress who is held by Donkey Kong. She is also reffered to as Pauline |
+| ![DK](https://www.mariowiki.com/images/e/e4/Dk1.gif)  | Donkey Kong | Enemy | Main antagonist that throws obstacles at Mario and guards Lady |
+| ![B](https://www.mariowiki.com/images/a/a1/Barrel.png)  | Barrel | Enemy | Thrown by Donkey Kong throughout 25m. Mario can easily jump over them and destroy them with his hammer |
+| ![B2](https://www.mariowiki.com/images/b/b4/Blue_barrel.png)  | Blue barrel | Enemy | Barrel that spawn a Fire if they reach an Oil Drum |
+| ![OD](https://www.mariowiki.com/images/9/9f/Oil_Drum.png)  | Oil drum | Enemy | Ocasionally spawns a Fire | 
+| ![FIRE](https://www.mariowiki.com/images/7/7d/Firesprite.png)  | Fire | Enemy | Flames that follow Mario and can be defeated by the hammer |
+| ![FIRE2](https://www.mariowiki.com/images/9/93/Foxfire_sprite.png)  | Foxfire | Enemy | Flames that appear in 100m |
+| ![CP](https://www.mariowiki.com/images/6/66/CementPie_sprite.png)  | Cement tub | Enemy | Cement that moves along belts and defeat Mario is he touches them |
+| ![J](https://www.mariowiki.com/images/4/46/Jack.png)  | Jack | Enemy | Obstacles that work like springs. They appear in 75m. They bound from where Donkey Kong stands before falling off an edge |
+| ![H](https://www.mariowiki.com/images/2/27/HammerDonkeyKong.png)  | Hammer | Item | Hammer used by Mario to defeat all enemies in the game |
+| ![U](https://www.mariowiki.com/images/0/06/Umbrella.png)  | Umbrella | Item | Gives point bonus |
+| ![Hat](https://www.mariowiki.com/images/d/d0/PaulinesHat.png)  | Hat | Item | Gives point bonus |
+| ![HB](https://www.mariowiki.com/images/5/5a/Handbag.png)  | Handbag | Item | Gives point bonus |
+
+
 
 ## *3. Gameplay* 
 
