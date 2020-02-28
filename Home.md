@@ -1,4 +1,30 @@
-# **Welcome to our Project-1 wiki!**
+# **Delete Teemo's Project 1: Donkey Kong**
+
+[Our logo]
+
+## *Donkey Kong*
+
+Donkey Kong is an arcade platform video game created by Nintendo in 1981. It is about a protagonist character, Mario (or Jumpman as it was called back then), who has to rescue a lady (Pauline) that has been kidnapped by an enormous gorilla named Donkey Kong. The player goes through different scenarios and has to dodge whatever attacks Donkey Kong throws against him in order to rescue Pauline.Donkey Kong is one of the most important games from the golden age of arcade video games as well as one of the most popular and greatest arcade games of all time.
+
+![SCRSHOT](https://www.mariowiki.com/images/b/bd/Donkey_Kong_arcade_25m.png)
+
+## *Team members*
+
+Maria Calle ([mav006](https://github.com/mav006))
+
+Paula Hitz ([paulahitz8](https://github.com/paulahitz8))
+
+Adrià Belmonte ([croaco](https://github.com/croaco))
+
+Irene Hernández ([ihedud](https://github.com/ihedud))
+
+
+
+## *Team photo*
+
+[Our team photo]
+
+
 
 ![CAT](https://image.winudf.com/v2/image/Y29tLkhEV2FsbHBhcGVyLmN1dGVjYXRjX3NjcmVlbl83XzE1MjQzNzk3MDNfMDMw/screen-7.jpg?fakeurl=1&type=.jpg)
-![lol](https://media1.tenor.com/images/21bbc42ae1024a927e313e024ae37a55/tenor.gif?itemid=14755744)
+
