@@ -25,7 +25,12 @@ Pauline:
 
 
 ## *Sprites*
-
+Sprites que tengo que separar y photoshopear :c 
+![1](https://www.spriters-resource.com/resources/sheets/43/45989.png)
+![2](https://www.spriters-resource.com/resources/sheets/43/45990.png)
+![3](https://www.spriters-resource.com/resources/sheets/43/46025.png)
+![4](https://www.spriters-resource.com/resources/sheets/43/46052.png)
+![5](https://www.spriters-resource.com/resources/sheets/103/106602.png)
 
 ## *Level Art*
 
