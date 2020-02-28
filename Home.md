@@ -23,7 +23,7 @@ Irene Hernández ([ihedud](https://github.com/ihedud))
 
 1. Home page
 
-2. General analysis
+2. [General analysis](https://github.com/paulahitz8/Project-1/wiki/General-Analysis)
 
 3. Design
 
