@@ -25,7 +25,7 @@ Irene Hernández ([ihedud](https://github.com/ihedud))
 
 2. [General analysis](https://github.com/paulahitz8/Project-1/wiki/General-Analysis)
 
-3. Design
+3. [Design](https://github.com/paulahitz8/Project-1/wiki/Design)
 
 4. [UI](https://github.com/paulahitz8/Project-1/wiki/UI)
 
