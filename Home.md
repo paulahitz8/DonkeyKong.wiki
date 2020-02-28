@@ -21,7 +21,7 @@ Irene Hernández ([ihedud](https://github.com/ihedud))
 
 ## *Index*
 
-1. Home page
+1. [Home ](https://github.com/paulahitz8/Project-1/wiki)
 
 2. [General analysis](https://github.com/paulahitz8/Project-1/wiki/General-Analysis)
 
