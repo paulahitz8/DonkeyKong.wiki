@@ -10,7 +10,7 @@ Donkey Kong is an arcade platform video game created by Nintendo in 1981. It is 
 
 ## *Team members*
 
-* Maria Calle [mav006](https://github.com/mav006): General Analysis and Design
+* Maria Calle ([mav006](https://github.com/mav006)): General Analysis and Design
 
 * Paula Hitz ([paulahitz8](https://github.com/paulahitz8)): Art and Design
 
