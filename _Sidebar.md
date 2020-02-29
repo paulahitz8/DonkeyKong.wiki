@@ -1,4 +1,4 @@
-## Index
+# Index
 
 1. [Home ](https://github.com/paulahitz8/Project-1/wiki)
 
