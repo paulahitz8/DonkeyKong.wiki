@@ -40,12 +40,9 @@ Sprites que tengo que separar y photoshopear :c
 
 ## *Level Art*
 
-### Title screen
-![TS](https://www.mariowiki.com/images/5/52/Dkong_title.png)
-
-
 ### Stage 1: 25m
 ![1](https://www.mariowiki.com/images/b/bd/Donkey_Kong_arcade_25m.png)
+During the first stage, Mario and Donkey Kong are introduced 
 
 
 ### Stage 2: 50m
