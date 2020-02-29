@@ -24,6 +24,8 @@ Donkey Kong is an arcade platform video game created by Nintendo in 1981. It is 
 * Irene Hernández ([ihedud](https://github.com/ihedud)): Audio
 
 
+
+
 ## *Index*
 
 1. [Home ](https://github.com/paulahitz8/Project-1/wiki)
@@ -37,6 +39,8 @@ Donkey Kong is an arcade platform video game created by Nintendo in 1981. It is 
 5. [Audio](https://github.com/paulahitz8/Project-1/wiki/Audio)
 
 6. [Art](https://github.com/paulahitz8/Project-1/wiki/Art)
+
+
 
 
 ## *Team photo*
