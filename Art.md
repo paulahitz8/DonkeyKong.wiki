@@ -38,18 +38,18 @@ Sprites que tengo que separar y photoshopear :c
 ![TS](https://www.mariowiki.com/images/5/52/Dkong_title.png)
 
 
-### Level 1: 25m
+### Stage 1: 25m
 ![1](https://www.mariowiki.com/images/b/bd/Donkey_Kong_arcade_25m.png)
 
 
-### Level 2: 50m
+### Stage 2: 50m
 ![2](https://www.mariowiki.com/images/c/cc/50m_3.png)
 
 
-### Level 3: 75m
+### Stage 3: 75m
 ![3](https://www.mariowiki.com/images/2/2a/75m_from_DK_Arcade.png)
 
 
-### Level 4: 100m
+### Stage 4: 100m
 ![4](https://www.mariowiki.com/images/3/3a/100m.png)
 
