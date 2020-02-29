@@ -10,10 +10,22 @@ Donkey Kong is an arcade platform video game created by Nintendo in 1981. It is 
   <img width="224" height="256# " src="https://www.mariowiki.com/images/5/52/Dkong_title.png# ">
 </p>
 
-![25](https://www.mariowiki.com/images/b/bd/Donkey_Kong_arcade_25m.png)
-![50](https://www.mariowiki.com/images/c/cc/50m_3.png)
-![75](https://www.mariowiki.com/images/2/2a/75m_from_DK_Arcade.png)
-![100](https://www.mariowiki.com/images/3/3a/100m.png)
+<p align="center">
+  <img width="224" height="256# " src="https://www.mariowiki.com/images/b/bd/Donkey_Kong_arcade_25m.png# ">
+</p>
+
+<p align="center">
+  <img width="224" height="256# " src="https://www.mariowiki.com/images/c/cc/50m_3.png# ">
+</p>
+
+<p align="center">
+  <img width="224" height="256# " src="https://www.mariowiki.com/images/2/2a/75m_from_DK_Arcade.png# ">
+</p>
+
+<p align="center">
+  <img width="224" height="256# " src="https://www.mariowiki.com/images/3/3a/100m.png#">
+</p>
+
 
 ## *Team members*
 
