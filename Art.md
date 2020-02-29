@@ -1,3 +1,5 @@
+The art in the arcade version of Donkey Kong is very interesting due to the technology available during the 1980s. The art style of the game is pixel art, which is a kind of digital art created with computers, where the images are made on the pixel level. This type of art originates from classic arcade games like *Space Invaders* (1978) or *Pac-Man* (1980). When creating pixel art, the positioning of each pixel has a big impact in the overall image. 
+
 ## *Mood Analysis*
 
 
