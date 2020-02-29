@@ -17,7 +17,6 @@ Donkey Kong:
 
 
 
-***
 
 Mario:
 <p align="center">
@@ -25,7 +24,7 @@ Mario:
 </p>
 
 
-***
+
 
 Pauline:
 <p align="center">
