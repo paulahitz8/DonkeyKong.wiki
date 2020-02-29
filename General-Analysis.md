@@ -1,4 +1,4 @@
-## *1. Genre, similar games and market positioning.*
+## *1. Genre, similar games and market positioning*
 
 Donkey Kong is a platform game in which the player controls a character named Mario. There are many similar games (it has been said that it was the first platform game ever, which means that it inspired every platform game made from then on), like Don Doko Don (1989) or Aldo’s Adventure (1987), which was heavily inspired on Donkey Kong. Donkey Kong succeeded commercially in Japan, but, most of all, it became extremely popular in the United States and Canada. The game's initial 2,000 units sold, and more orders were made. Arakawa began manufacturing the electronic components in Redmond because waiting for shipments from Japan was taking too long. By October, Donkey Kong was selling 4,000 units a month, and by late June 1982, Nintendo had sold 60,000 Donkey Kong machines overall and earned $180 million.
 
