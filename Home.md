@@ -6,7 +6,7 @@
 ***
 
 <p align="center">
-  <img width="795" height="330# " src="https://www.mariowiki.com/images/0/0c/Donkey_Kong_-_Logo2.png">
+  <img width="695" height="230# " src="https://www.mariowiki.com/images/0/0c/Donkey_Kong_-_Logo2.png">
 </p>
 
 
