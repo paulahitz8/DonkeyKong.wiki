@@ -31,15 +31,15 @@ Pauline:
 
 
 ## *Sprites*
-We divided the sprites in the different stages. Inside the stage folders there are different kinds of sprites: static sprites, animated sprites and stage sprites. There is also one more folder with random sprites in the game that do not belong to any level. 
+We divided the sprites in the different stages. Inside the stage folders there are different kinds of sprites: static sprites, cinematic sprites and stage sprites. There is also one more folder with random sprites in the game that do not belong to any level. 
 
-Click here for stage 25m and 50m sprites!
+Click [here](https://github.com/paulahitz8/Project-1/tree/master/Sprites/25m%2050m) for stage 25m and 50m sprites!
 
-Click here for stage 75m and 100m sprites!
+Click [here ](https://github.com/paulahitz8/Project-1/tree/master/Sprites/75m%20100m) for stage 75m and 100m sprites!
 
-Click here for random sprites!
+Click [here](https://github.com/paulahitz8/Project-1/tree/master/Sprites/Random%20Sprites) for random sprites!
 
-Click here to see the original images where the sprites are from!
+Click [here](https://github.com/paulahitz8/Project-1/tree/master/Sprites/Original%20images) to see the original images where the sprites are from!
 
 
 ## *Level Art*
