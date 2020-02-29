@@ -42,17 +42,19 @@ Sprites que tengo que separar y photoshopear :c
 
 ### Stage 1: 25m
 ![1](https://www.mariowiki.com/images/b/bd/Donkey_Kong_arcade_25m.png)
-During the first stage, Mario and Donkey Kong are introduced 
+During the first stage, Mario and Donkey Kong are introduced. We can see Donkey Kong carrying Pauline to the top of the ladders, where Mario has to reach in order to save her. Barrels are now introduced, with its base color being orange. There is another type of barrels which are the blue ones. We can see the use of complementary colors (blue and orange) in order to create a contrast between these two kind of barrels. Like the barrels, the fire is also orange, and its variant is blue. The hammer has a bright red color, so it's very clear to identify, since it's the weapon Mario has to use to make his path clear. During the first level, the platforms where they are all located is pink with blue ladders. When Mario finally reaches the top, Donkey Kong goes for Pauline and takes her to the second stage.
 
 
 ### Stage 2: 50m
 ![2](https://www.mariowiki.com/images/c/cc/50m_3.png)
+During this second stage, what we first see is the change of color and shape of the platforms. The colors used here are now orange platforms with white stairs, which helps a lot to differenciate it from the previous level. We also see that the platforms are no longer crooked, they are straight, but now, there are more moving objects that threaten Mario. We can see that there are two types of platforms, regular ones and ones that reduce Mario's mobibility. 
 
 
 ### Stage 3: 75m
 ![3](https://www.mariowiki.com/images/2/2a/75m_from_DK_Arcade.png)
-
+In the thirds stage we see a huge difference. Even though we come back to pink platforms and blue ladders, there are moving platforms that shift vertically. 
 
 ### Stage 4: 100m
 ![4](https://www.mariowiki.com/images/3/3a/100m.png)
+During the final stage, not only there are new enemies introduced like the Foxfire, but the use of complementary colors is once again being used. There are blue platforms with yellow ladders, which helps us differenciate both of them as well as making the visuals appealing to our eyes. In comparison to other stages, Donkey Kong now stands in the center of the platform he's on, which in my opinion makes it scarier and more threatening. 
 
