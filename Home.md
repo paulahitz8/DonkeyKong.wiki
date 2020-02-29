@@ -1,4 +1,4 @@
-# **Delete Teemo's Project 1: Donkey Kong**
+# ***Delete Teemo*'s Project 1: Donkey Kong**
 
 [Our logo]
 
@@ -10,13 +10,13 @@ Donkey Kong is an arcade platform video game created by Nintendo in 1981. It is 
 
 ## *Team members*
 
-Maria Calle ([mav006](https://github.com/mav006))
+* Maria Calle [mav006](https://github.com/mav006)
 
-Paula Hitz ([paulahitz8](https://github.com/paulahitz8))
+* Paula Hitz ([paulahitz8](https://github.com/paulahitz8))
 
-Adrià Belmonte ([croaco](https://github.com/croaco))
+* Adrià Belmonte ([croaco](https://github.com/croaco))
 
-Irene Hernández ([ihedud](https://github.com/ihedud))
+* Irene Hernández ([ihedud](https://github.com/ihedud))
 
 
 ## *Index*
