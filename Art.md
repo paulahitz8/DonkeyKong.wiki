@@ -31,12 +31,16 @@ Pauline:
 
 
 ## *Sprites*
-Sprites que tengo que separar y photoshopear :c 
-![1](https://www.spriters-resource.com/resources/sheets/43/45989.png)
-![2](https://www.spriters-resource.com/resources/sheets/43/45990.png)
-![3](https://www.spriters-resource.com/resources/sheets/43/46025.png)
-![4](https://www.spriters-resource.com/resources/sheets/43/46052.png)
-![5](https://www.spriters-resource.com/resources/sheets/103/106602.png)
+We divided the sprites in the different stages. Inside the stage folders there are different kinds of sprites: static sprites, animated sprites and stage sprites. There is also one more folder with random sprites in the game that do not belong to any level. 
+
+Click here for stage 25m and 50m sprites!
+
+Click here for stage 75m and 100m sprites!
+
+Click here for random sprites!
+
+Click here to see the original images where the sprites are from!
+
 
 ## *Level Art*
 
