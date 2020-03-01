@@ -2,7 +2,7 @@ The audios played in Donkey Kong are really simple and the same ones are repeate
 
 Click [here](https://github.com/paulahitz8/DonkeyKong/tree/master/Audios) to access to all the files down below.
 
-### Music
+## *Music*
 
 [How high can you get](https://github.com/paulahitz8/DonkeyKong/blob/master/Audios/05%20How%20high%20can%20you%20get.ogg)
 
@@ -36,7 +36,8 @@ Click [here](https://github.com/paulahitz8/DonkeyKong/tree/master/Audios) to acc
 </p>
 
 
-### Effects
+## *Effects*
+
 
 [Walking](https://github.com/paulahitz8/DonkeyKong/blob/master/Audios/15%20SFX%20(Walking).wav)
 
