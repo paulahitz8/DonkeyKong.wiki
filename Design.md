@@ -40,7 +40,7 @@ These screens combine to form levels, which become progressively harder. For exa
 
 ## *3. Gameplay* 
 
-bla bla bla
+The main goal of the game is to climb metallic beams and kill the enemies you encounter on the way. Between each beam there are vertical stairs which the player can climb. The enemies can either be smashed with a hammer or jumped over.
 
 
 ## *4. Controls*
