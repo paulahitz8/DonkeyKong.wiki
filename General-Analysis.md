@@ -26,7 +26,7 @@ The hardware has the memory capacity for displaying 128 foreground sprites at 16
 
 It is indisputable that Donkey Kong was a hit as well as a milestone in video game history. Not only for being the first platform game, but because it was one of the firsts games that hed a substantial narrative. How did this game come to life?
 
-Nintendo had an objective: become popular in America. It had already been making efoorrts to accomplish this goal, but none of them had achieved the success it wanted. One example is Radar Scope (1979), a game that left many copies unsold. 
+Nintendo had an objective: become popular in America. It had already been making efforts to accomplish this goal, but none of them had achieved the success it wanted. One example is Radar Scope (1979), a game that left many copies unsold. 
 Nintendo had been trying to get popular in America, but all efforts hadn’t come to anything, like Radar Scope, a game that had so littl esuccess that left Nintendo with many copies unsold.
 
 Hiroshi Yamauchi, the president of the company, thought of a way to make something useful out of these copies, to reuse them somehow. He decided to just use the basic hardware and software to create a new game with possibilities to succeed at less cost. To do so, he assigned Shigeru Miyamoto as main developer and appointed Nintendo chief ingineer Gunpei Yokoi to oversee the project. Nintendo's budget was $ 100,000.
