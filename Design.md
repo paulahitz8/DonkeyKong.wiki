@@ -40,7 +40,7 @@ These screens combine to form levels, which become progressively harder. For exa
 
 ## *3. Gameplay* 
 
-The main goal of the game is to climb metallic beams and kill the enemies you encounter on the way. Between each beam there are vertical stairs which the player can climb. The enemies can either be smashed with a hammer or jumped over.
+The main goal of the game is to climb metallic beams and kill the enemies you encounter on the way. Between each beam there are vertical stairs which the player can climb. The enemies can either be smashed with a hammer or jumped over. There are different types of enemies; some of them, such as the fireballs, can only be killed by the hammer. The hammers can be randomly found around the screen, and once Mario touches it, he can use it, but it only lasts for a few seconds.
 
 
 ## *4. Controls*
