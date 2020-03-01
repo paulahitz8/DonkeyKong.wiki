@@ -10,9 +10,13 @@ Commercially, Donkey Kong had a moderate success in Japan, but was a massive hit
 
 ## *2. Technical profile*
 
-About technical specifications, the game uses a Z80 @3.072 MHz CPU, which was one of the most successful micro processors on the market, launched in July 1976 and popularized through computers like Amstrad CPC computers or the Sinclair ZX Spectrum. 
+About technical specifications, the hardware and software for Donkey Kong was basically the same it was for Radar Scope, because they reused them when Radar Scope turned out to be unsuccessful. To do so, some changes had to be introduced.
 
-The game is displayed in a Raster monitor (vertical, 224 x 256 resolution, 256 out of 768 colors), which means that it worked with vectors to display computer graphics, it was very popular until the 1980s decade.
+The circuit board of Radar Scope was restructured for Donkey Kong. The Radar Scope hardware had functions Donkey Kong did not require, se they were removed. They also reduced the scale of the circuit board. While the gameplay and graphics were reworked for updated ROM chips, the existing CPU, sound hardware and monitor were left intact.
+
+The game uses a Z80 @3.072 MHz CPU, which was one of the most successful micro processors on the market, launched in July 1976 and popularized through computers like Amstrad CPC computers or the Sinclair ZX Spectrum. 
+
+It is displayed in a Raster monitor (vertical, 224 x 256 resolution, 256 out of 768 colors), which means that it worked with vectors to display computer graphics, it was very popular until the 1980s decade.
 
 The hardware has the memory capacity for displaying 128 foreground sprites at 16x16 pixels each and 256 background tiles at 8x8 pixels each. Mario and all moving objects used single sprites, Pauline was taller, so she needed two sprites,and Donkey Kong was even bigger, so he needed six sprites. Since this game used alomst exactly the same hardware and software as a previous game (Radar Scope) the character set, scoreboard, upper HUD display, and font were almost identical to said game, with palette differences.
 
@@ -20,13 +24,16 @@ The hardware has the memory capacity for displaying 128 foreground sprites at 16
 
 ## *3. History of the game*
 
-Nintendo had been trying to get popular in America, but all efforts hadn’t come to anything, like Radar Scope, a game that left Nintendo with many copies unsold.
-To to do something with them, the company's president, Hiroshi Yamauchi, thought of turning them into something new, keeping the same hardware and software. They wanted to “reuse” all of them for another game. He put Shigeru Miyamoto to it and appointed Nintendo chief engineer Gunpei Yokoi to oversee the project. Nintendo's game development budget was $ 100,000.
+It is indisputable that Donkey Kong was a hit as well as a milestone in video game history. Not only for being the first platform game, but because it was one of the firsts games that hed a substantial narrative. How did this game come to life?
 
-At the time, Nintendo was trying to get licence for Popeye, but failed. They took the opportunity to create new characters that could then be marketed and used in later games. Miyamoto came up with a love triangle between a gorilla, a carpenter, and a girl that was similar to the romantic plot from Popeye . Miyamoto decided that one of the characters would be an ape, which he said was "nothing too evil or repulsive", and said ape would be the pet of the main character, "a funny, hang-loose kind of guy”.
+Nintendo had an objective: become popular in America. It had already been making efoorrts to accomplish this goal, but none of them had achieved the success it wanted. One example is Radar Scope (1979), a game that left many copies unsold. 
+Nintendo had been trying to get popular in America, but all efforts hadn’t come to anything, like Radar Scope, a game that had so littl esuccess that left Nintendo with many copies unsold.
 
-The circuit board of Radar Scope was restructured for Donkey Kong. The Radar Scope hardware had functions Donkey Kong did not require, se they were removed and reduced the scale of the circuit board.While the gameplay and graphics were reworked for updated ROM chips, the existing CPU, sound hardware and monitor were left intact.
-The game officially went on sale in July 1981.
+Hiroshi Yamauchi, the president of the company, thought of a way to make something useful out of these copies, to reuse them somehow. He decided to just use the basic hardware and software to create a new game with possibilities to succeed at less cost. To do so, he assigned Shigeru Miyamoto as main developer and appointed Nintendo chief ingineer Gunpei Yokoi to oversee the project. Nintendo's budget was $ 100,000.
+
+The game was initially going to be something about Popeye, since it was already a popular character and had possibilities of sell nicely. This was not possible in the end because the company lost the battle for the license. Instead, the developers decided to take the oportunity and create new characters of their own, that could be marketed and usedin later games. Miyamoto came up with a love triangle between a gorilla, a carpenter, and a girl that was similar to the romantic plot from Popeye. He decided that one of the characters would be an ape, which he said was "nothing too evil or repulsive", and said ape would be the pet of the main character, "a funny, hang-loose kind of guy”. The idea for the name Kong came from the movie King Kong and the 'Donkey' part apparently meant stupid according to a Japanese/English dictionary, so they thought it was a good fit.
+
+Once they had an idea, they redesigned Radar Scope's hardware and software to fit Donkey Kong, and it officially went on sale in July 1981.
 
 Makers of video game consoles became interested when the success became clear. Taito offered a considerable sum to buy all rights to Donkey Kong, but Nintendo turned them down. With the popularity that Donkey Kong acquired, many companies began to want to make versions for their own consoles.
 
