@@ -49,4 +49,5 @@ To pass the first stage, the player has to get Mario to the top beam, where Lady
 ## *4. Controls*
 
 As an arcade game, Donkey Kong controls' were simple, not only so that anyone could pick up what to do quickly, but also because the gameplay itself did not require much more. At the player disposal there was a joystick, which the player could move top, bottom, left or right; and  a button to make Jumpman jump in whatever direction he was moving or upwards if still.
+
 ![](https://lh6.googleusercontent.com/UXYTkONYqde4BGZhHQLdTy9R8f5WcJKmNbIpnIUs0ejZvWJ_EaEUtO0sXk7cwDsovTeO8ShTPjrJsN5YU8sS1v3f2s4QsroKlzU9mKYtx14oLzlSt4OMx6D-O5ulU4o7UmqA3oY)
