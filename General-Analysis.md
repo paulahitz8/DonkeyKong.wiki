@@ -11,7 +11,9 @@ Commercially, Donkey Kong had a moderate success in Japan, but was a massive hit
 ## *2. Technical profile*
 
 About technical specifications, the game uses a Z80 @3.072 MHz CPU, which was one of the most successful micro processors on the market, launched in July 1976 and popularized through computers like Amstrad CPC computers or the Sinclair ZX Spectrum. 
+
 The game is displayed in a Raster monitor (vertical, 224 x 256 resolution, 256 out of 768 colors), which means that it worked with vectors to display computer graphics, it was very popular until the 1980s.
+
 The hardware has the memory capacity for displaying 128 foreground sprites at 16x16 pixels each and 256 background tiles at 8x8 pixels each. Mario and all moving objects use single sprites, the taller Pauline uses two sprites, and the larger Donkey Kong uses six sprites.The character set, scoreboard, upper HUD display, and font are almost identical to Radar Scope, with palette differences.
 
 
