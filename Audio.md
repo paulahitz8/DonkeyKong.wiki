@@ -18,3 +18,67 @@ Stage 4
 Ending
 
 ![Ending](https://lh3.googleusercontent.com/proxy/fWdZ3qmG13KHKZTM2_BPOOkKx9vSjHftdFFmczh0iN3jbVEc6jxwO1zFJaO1S3479589A7nwyzH_P53MEXENC1l9Cr9H)
+
+Walking
+
+This effect is fired every time Mario makes a step.
+
+Jumping
+
+This effect is fired every time Mario jumps.
+
+Stomping
+
+This effect is fired every time Donkey Kong stomps.
+
+Hurry up
+
+This effect is fired every time the Mario is running out of time (bonus).
+
+Kill
+
+This effect is fired every time Mario kills an enemy.
+
+Hammer
+
+This effect is fired every time Mario grabs the hammer.
+
+All rounds cleared
+
+This effect is fired when all rounds are cleared and the game is completely finished.
+
+Falling
+
+This effect is fired every time something falls (either Donkey Kong or any other enemy).
+
+Bonus
+
+This effect is fired every time Mario gets bonus points (either when he jumps over an enemy or kills it with the hammer).
+
+Miss
+
+This effect is fired every time Mario is hitted by an enemy or when the time (bonus) is over.
+
+Coin
+
+This effect is fired every time a coin is inserted in the arcade machine or every time the jumping spring enemy jumps.
+
+Start up 1
+
+This effect is fired every time the game is started.
+
+Start up 2 / stage opening 2
+
+This effect is fired when the game is started and when Donkey Kong finishes setting up the first stage.
+
+Stage opening 1
+
+This effect is fired when the first stage is started.
+
+Stage clear 1
+
+This effect is fired every time the first, the second or the third stages are cleared.
+
+Stage clear 2
+
+This effect is fired every time the forth stage is cleared.
