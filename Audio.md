@@ -1,4 +1,5 @@
 The audios played in Donkey Kong are really simple and the same ones are repeated for different purposes.
+Click [here](https://github.com/paulahitz8/DonkeyKong/tree/master/Audios) to access to all the files down below.
 
 ### Music
 
