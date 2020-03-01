@@ -1,4 +1,4 @@
-## HUD Analysis
+## *HUD Analysis*
 
 ![User interface in the first stage](https://i.gyazo.com/d7add9a4ae4002170e0db390a4f55d15.png)
  
@@ -73,6 +73,6 @@ Finally, we reach the final stage. This stage, once again maintains the same cle
 ![](https://lh3.googleusercontent.com/2wrmzShJXHbid7nGu4WG8mUjpk0X87EABd4HNKZSA8-Q4OqaKSl4qyAGIxDN8GwUZRmph6n_eS6CCVHfPtMCE0oEzgQ9eIT9CZCc9-bh-famJSKN9dnpa-t-qauAppwZM_8dq8Y)
 
 
-## Workflow of menus
- 
+## *Workflow of menus*
+
 ![](https://i.gyazo.com/7efdcd7b62f632aa71da463d489a9a14.png)
