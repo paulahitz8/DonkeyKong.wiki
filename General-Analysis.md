@@ -42,4 +42,4 @@ Due to this, it's not rare that there are a lot of versions: Coleco also release
 
 In the end, the game could also be played in the Apple II, Atari 7800, Intellivision, Commodore VIC-20, Famicom Disk System, IBM PC booter, ZX Spectrum, Amstrad CPC, MSX, Atari 8-bit family and Mini-Arcade versions.
 
-Both franchises, Donkey Kong and Mario, have evolved and now are some of the most important characters for Nintendo. They are known internationally and keep contributing to their company millions and millions in sales and revenue
+Both franchises, Donkey Kong and Mario, have evolved and now are some of the most important characters for Nintendo. They are known internationally and keep contributing to their company millions and millions in sales and revenue.
