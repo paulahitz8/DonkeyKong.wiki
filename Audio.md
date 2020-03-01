@@ -6,11 +6,15 @@ Click [here](https://github.com/paulahitz8/DonkeyKong/tree/master/Audios) to acc
 
 [How high can you get](https://github.com/paulahitz8/DonkeyKong/blob/master/Audios/05%20How%20high%20can%20you%20get.ogg)
 
-![How high can you get](https://xtremeretro.com/wp-content/uploads/2017/09/Donkey-Kong-Ikegami-Tsushinki-Nintendo-Arcade-Coin-Op-1981-Xtreme-Retro-1.png)
+<p align="center">
+  <img width="224" height="256" src="https://xtremeretro.com/wp-content/uploads/2017/09/Donkey-Kong-Ikegami-Tsushinki-Nintendo-Arcade-Coin-Op-1981-Xtreme-Retro-1.png">
+</p>
 
 [Stage 1](https://github.com/paulahitz8/DonkeyKong/blob/master/Audios/06%20Stage%201%20BGM.ogg)
 
-![Stage 1](https://upload.wikimedia.org/wikipedia/en/thumb/3/3f/Donkey_Kong_NES_Screenshot.png/200px-Donkey_Kong_NES_Screenshot.png)
+<p align="center">
+  <img width="224" height="236" src="https://upload.wikimedia.org/wikipedia/en/thumb/3/3f/Donkey_Kong_NES_Screenshot.png/200px-Donkey_Kong_NES_Screenshot.png">
+</p>
 
 [Stage 2](https://github.com/paulahitz8/DonkeyKong/blob/master/Audios/09%20Stage%202%20BGM.ogg)
 
