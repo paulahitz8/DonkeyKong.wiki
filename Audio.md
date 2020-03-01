@@ -1,9 +1,8 @@
 The audios played in Donkey Kong are really simple and the same ones are repeated for different purposes.
+
 Click [here](https://github.com/paulahitz8/DonkeyKong/tree/master/Audios) to access to all the files down below.
 
 ### Music
-
-[How high can you get](https://raw.githubusercontent.com/ihedud/Project-1/master/Audios/05.ogg "How high can you get")
 
 [05](Project-1/Audios/05.ogg)
 
