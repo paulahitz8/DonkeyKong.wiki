@@ -1,7 +1,9 @@
 ## *1. Genre, similar games and market positioning*
 
 Donkey Kong is a platform game in which the player controls a character named Mario. This was the first time Mario was displayed on a screen, by the name of Jumpman, and from there his and his antagonists (Donkey Kong) career skyrocketed. They both became heroes eventually. Donkey Kong 1981 settled the ground for every platforming game made from then on, so this game is considered one of the classics and very important in video game history.
+
 Because of this, there are many similar games like Don Doko Don (1989) or Aldo’s Adventure (1987), which were heavily inspired on Donkey Kong. One could consider that every platforming game made has it's roots in Donkey Kong.
+
 Commercially, Donkey Kong had a moderate success in Japan, but was a massive hit in the United States and Canada. Units got sold so fast that after the 2000 initial units were sold as well as every new order they made for more, Arakawa began manufacturing the electronic components themselves, in Redmond, because the orders took too long for the amount of demand. By October, Donkey Kong was selling 4,000 units a month, and by late June 1982, Nintendo had sold 60,000 Donkey Kong machines overall and had made $180 million.
 
 
