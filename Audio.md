@@ -10,3 +10,7 @@ Stage 1
 Stage 2
 
 ![Stage 2](https://www.classicgaming.cc/classics/donkey-kong/images/donkey-kong-arcade-screen-piefactory.jpg)
+
+Stage 4
+
+![Stage 4](https://i.ytimg.com/vi/bHWdopIIGzQ/maxresdefault.jpg)
