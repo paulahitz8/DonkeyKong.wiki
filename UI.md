@@ -60,33 +60,44 @@ If you were to fail the stage and run out of lives you would then be directed to
 
 After you complete the level, there is a short animation in which Donkey Kong takes Pauline and climbs to the next stage. Then there is a transition scene just like the first one indicating the height of the stage you are about to enter.
 
-![](https://lh4.googleusercontent.com/Eww-s_cXPrQlh-4qhTY98RqZAHOYor9CihdvLMUAFYymzBK9fo1Y-iHLaT0cC2VVXwtGSvzolWp2y2mZ4PSY79sdfDxZ6G-lCZMeoF9WDC65S9TlkZN6glE3pXeBWY4SWvWGo68)
 
+<p align="center">
+  <img width="224" height="256" src="https://lh4.googleusercontent.com/Eww-s_cXPrQlh-4qhTY98RqZAHOYor9CihdvLMUAFYymzBK9fo1Y-iHLaT0cC2VVXwtGSvzolWp2y2mZ4PSY79sdfDxZ6G-lCZMeoF9WDC65S9TlkZN6glE3pXeBWY4SWvWGo68">
+</p>
 
 The player would then enter the second stage. The information displayed for the player keeps the same structure as before, with the biggest change being the bonus score reset, done at the beginning of each stage.
 
-![](https://lh6.googleusercontent.com/y7kkZJqFAz_1BD6jwTz1BoPVpo9lpFiEdfmkM2ekmpJKZKSe1oG1F9-Fm5L8IzXNoTogoFztMFRBMYwFGJ3D3Sx_94xgqubRm0SmcbvT0K9Mdc8i8DZdjQ32LyUOeiAkhnl6ak0)
+<p align="center">
+  <img width="224" height="256" src="https://lh6.googleusercontent.com/y7kkZJqFAz_1BD6jwTz1BoPVpo9lpFiEdfmkM2ekmpJKZKSe1oG1F9-Fm5L8IzXNoTogoFztMFRBMYwFGJ3D3Sx_94xgqubRm0SmcbvT0K9Mdc8i8DZdjQ32LyUOeiAkhnl6ak0">
+</p>
 
 
 Once the level is completed, we would once again enter the transition screen showing the new height for the next stage, in this case 75 metres.
 
-![](https://lh3.googleusercontent.com/Oh58vwRaqVmzpUMzrzBt6USI80TjvDv9Rj0g6KtkjipZ2cfBqCJICUgQKoNqTrjCZgWlTbGGRqo56Zj4IEM5RIKUo7lxl0Drhei95Sw)
 
+<p align="center">
+  <img width="224" height="256" src="https://lh3.googleusercontent.com/Oh58vwRaqVmzpUMzrzBt6USI80TjvDv9Rj0g6KtkjipZ2cfBqCJICUgQKoNqTrjCZgWlTbGGRqo56Zj4IEM5RIKUo7lxl0Drhei95Sw">
+</p>
 
 The third and second to last stage maintains the information displayed in previous levels.
 
-![](https://lh4.googleusercontent.com/CRdGDh9V7-SrmAXIrtjeOKHa8SfK_1O3dRTGkGU6K-SOvg_aSm8MhtJQfRHxnzA6NsyROTVQKY5b2YuXeOpA-vrtCmLh7JJo68nQ8WsPrScFXWFSHNloJikyYRVI5OFTUWVF7FQ)
 
+<p align="center">
+  <img width="224" height="256" src="https://lh4.googleusercontent.com/CRdGDh9V7-SrmAXIrtjeOKHa8SfK_1O3dRTGkGU6K-SOvg_aSm8MhtJQfRHxnzA6NsyROTVQKY5b2YuXeOpA-vrtCmLh7JJo68nQ8WsPrScFXWFSHNloJikyYRVI5OFTUWVF7FQ">
+</p>
 
 We now enter the last transition screen showing the final stage, with a height of 100 metres.
 
-![](https://lh6.googleusercontent.com/Fm3X3iKWRiJCH7tTNkB7qc2yhelVhtJrzbkFCJkr7eax0yTZn0Sk-1U8nxjuiV_OvqWC5RoHwqElKVSGGx-65looX0dOxbblcJkB_jU)
-
+<p align="center">
+  <img width="224" height="256" src="https://lh6.googleusercontent.com/Fm3X3iKWRiJCH7tTNkB7qc2yhelVhtJrzbkFCJkr7eax0yTZn0Sk-1U8nxjuiV_OvqWC5RoHwqElKVSGGx-65looX0dOxbblcJkB_jU">
+</p>
 
 Finally, we reach the final stage. This stage, once again maintains the same clear information as before.
 
-![](https://lh3.googleusercontent.com/2wrmzShJXHbid7nGu4WG8mUjpk0X87EABd4HNKZSA8-Q4OqaKSl4qyAGIxDN8GwUZRmph6n_eS6CCVHfPtMCE0oEzgQ9eIT9CZCc9-bh-famJSKN9dnpa-t-qauAppwZM_8dq8Y)
 
+<p align="center">
+  <img width="224" height="256" src="https://lh3.googleusercontent.com/2wrmzShJXHbid7nGu4WG8mUjpk0X87EABd4HNKZSA8-Q4OqaKSl4qyAGIxDN8GwUZRmph6n_eS6CCVHfPtMCE0oEzgQ9eIT9CZCc9-bh-famJSKN9dnpa-t-qauAppwZM_8dq8Y">
+</p>
 
 ## *Workflow of menus*
 
