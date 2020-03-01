@@ -8,18 +8,20 @@ The game opens with the gorilla climbing some ladders to the top of a constructi
 
 ## *2. Analysis of each level*
 
-The game is divided into four different one-screen stages. Each represents 25 meters of the structure Donkey Kong has climbed, one stage being 25 meters higher than the previous. The final screen occurs at 100 m. Later ports of the game omit or change the sequence of the screens; the original arcade version includes:
+The game has four different stages with one bakground each. They represent 25 vertical meters of the structure that Donkey Kong climbed with Mario's girlfriend. The final stage is at 100m from the ground.
 
-1. Stage 1: 25m — Mario must scale a seven-story construction site made of crooked girders and ladders while jumping over or hammering barrels and oil barrels tossed by Donkey Kong. The hero must also avoid flaming balls, which generate when an oil barrel collides with an oil drum. Players routinely call this screen "Barrels".
+1. Stage 1: 25m — Commonly named "Barrels". Mario faces a seven-story construction site made of crooked girders (those that Donkey Kong moved when he stomped his feet). He has to jump over or hammer barrels (some with oil, some without oil) that are tossed at himby Donkey Kong. He must also dodge fire balls (created when an oil barrel collides with an oil drum)
 
-2. Stage 2: 50m — Mario must climb a five-story structure of conveyor belts, each of which transports pans of cement. The fireballs also make another appearance. This screen is sometimes referred to as the "Factory" or "Pie Factory" due to the resemblance of the cement pans to pies.
+2. Stage 2: 50m — Commonly called "Factory". Mario has to climb a five -story structure of conveyor belts that have cement blocks on them. There are also some fire balls.
 
-3. Stage 3: 75m — Mario rides up and down elevators while avoiding fireballs and bouncing objects, presumably spring-weights. The bouncing weights (the hero's greatest danger in this screen) emerge on the top level and drop near the rightmost elevator. The screen's common name is "Elevators".
+3. Stage 3: 75m — Called "Elevators". Mario discovers an elevator system he has to ride up and down while avoiding more fireballs and spring-weights. These weights appear on the top of the screen and drop near an elevator
 
-4. Stage 4: 100m — Mario must remove eight rivets, which support Donkey Kong. The fireballs remain the primary obstacle. Removing the final rivet causes Donkey Kong to fall and the hero to be reunited with the Lady/Pauline. This is the final screen of each level. Players refer to this screen as "Rivets".
+4. Stage 4: 100m — Called "Rivets". Mario needs to remove eight rivets that gice Donkey Kong support while avoiding fireballs. When he is done removing them, Donkey Kong falls and Mario is reunited with Pauline.
 
+These screens combine to increase the difficulty of the levels. The difficulty increase is seen in the speed of fireballs and the trajectory and speed of Donkey Kong's barrels. 
+There is a 22nd level (unoficially known as the kill screen), which is actually an error, because the player gets killed after a few seconds in it and ends the game.
 
-These screens combine to form levels, which become progressively harder. For example, Donkey Kong begins to hurl barrels more rapidly and sometimes diagonally, and fireballs get quicker. The victory music alternates between levels 1 and 2. The 22nd level is unofficially known as the kill screen due to an error in the game's programming that kills Jumpman after a few seconds, effectively ending the game. With its four unique levels, Donkey Kong was the most complex video game at the time of its release, and only the second game to feature multiple levels.
+These levels are very important, because, even if they seem too little, Donkey Kong was the most complex video game at the time, and the second game to feature multiple levels.
 
 | Image  | Name | Type | Information |
 | :---: | :---: | :---: | :---: | 
