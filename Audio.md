@@ -6,3 +6,7 @@
 Stage 1
 
 ![Stage 1](https://upload.wikimedia.org/wikipedia/en/thumb/3/3f/Donkey_Kong_NES_Screenshot.png/200px-Donkey_Kong_NES_Screenshot.png)
+
+Stage 2
+
+![Stage 2](https://www.classicgaming.cc/classics/donkey-kong/images/donkey-kong-arcade-screen-piefactory.jpg)
