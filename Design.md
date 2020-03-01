@@ -40,8 +40,9 @@ These screens combine to form levels, which become progressively harder. For exa
 
 ## *3. Gameplay* 
 
-The game has different rounds, and in each one a new level is added. As rounds go by, the repeated levels gain difficulty (for example, the barrels thrown by Donkey Kong move faster). Each level lasts a certain amount of time, and once it's over, the player has to start again, but if the player makes it through the level before the time is over, the timer restarts. 
+The game has different rounds, and in each one a new level is added. As rounds go by, the repeated levels gain difficulty (for example, the barrels thrown by Donkey Kong move faster). Each level lasts a certain amount of time (counted by bonus points), and once it's over, the player has to start again, but if the player makes it through the level before the time is over, the timer restarts. 
 The main goal of the game is to climb metallic beams and kill the enemies you encounter on the way. Between each beam there are vertical stairs which the player can climb. The enemies can either be smashed with a hammer or jumped over. There are different types of enemies; some of them, such as the fire and the firefox, can only be killed by the hammer. The hammers can be randomly found around the screen, and once Mario touches it, he can use it, but it only lasts for a few seconds. 
+There are other objects distributed around the levels apart from the hammer (the umbrella, the handbag and the hat) that provide bonus points when touched.
 
 
 ## *4. Controls*
