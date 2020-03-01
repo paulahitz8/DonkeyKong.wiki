@@ -8,7 +8,7 @@
 </p>
 
 
-Donkey Kong is an arcade platform video game created by Nintendo in 1981. It is about a protagonist character, Mario (or Jumpman as it was called back then), who has to rescue a lady (Pauline) that has been kidnapped by an enormous gorilla named Donkey Kong. The player goes through different scenarios and has to dodge whatever attacks Donkey Kong throws against him in order to rescue Pauline. This game is one of the most important games from the golden age, and it has been one of the most popular as well.
+*Donkey Kong* is an arcade platform videogame created by Nintendo in 1981. It is about a protagonist character, Mario (first called Jumpan), who has to rescue a lady in distress called Pauline (originally named Lady) who has been kidnapped by an enormous gorilla called Donkey Kong. The player goes through different scenarios and has to dodge attacks Donkey Kong throws against him in order to rescue Pauline. This game is one of the most important and popular games of the Arcade Golden Age.
 
 
 <p align="center">
