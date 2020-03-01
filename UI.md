@@ -47,12 +47,15 @@ Once the introduction is finished, the game briefly shows this screen displaying
 
 It is now when the first level begins and your HUD is now in place, displaying the number of lives left, your score and your current bonus score, which slowly decays with time.
 
-![First stage](https://lh6.googleusercontent.com/XBvQb7mmLd8n8A6FJLcExszal7rMOjvJf3UOE6hYv9CxOd-bdjchnI8YK4xviRgBnoubkCIY8Zm9GOGb4z7bIPqG5q1VDXNM1A8SpSMAEEcssy4H-uWLDdUf_GLa3bug882Wdjo)
-
+<p align="center">
+  <img width="224" height="256" src="https://lh6.googleusercontent.com/XBvQb7mmLd8n8A6FJLcExszal7rMOjvJf3UOE6hYv9CxOd-bdjchnI8YK4xviRgBnoubkCIY8Zm9GOGb4z7bIPqG5q1VDXNM1A8SpSMAEEcssy4H-uWLDdUf_GLa3bug882Wdjo">
+</p>
 
 If you were to fail the stage and run out of lives you would then be directed to the “Game Over” screen in which you can see the top 5 high score saved in the machine and an interface to introduce your own name to save the score you achieved in your run.
 
-![](https://lh4.googleusercontent.com/WRVH5gE4Y5uUGVCbVcoWBFDblRGqlAYkyocWlOea00IBsBY0dFhzF9GdhNJk39RDGb3AEc6jtUKF_27yU1aYZp1daTDNgOw9S93UCQ)
+<p align="center">
+  <img width="224" height="256" src="https://lh4.googleusercontent.com/WRVH5gE4Y5uUGVCbVcoWBFDblRGqlAYkyocWlOea00IBsBY0dFhzF9GdhNJk39RDGb3AEc6jtUKF_27yU1aYZp1daTDNgOw9S93UCQ">
+</p>
 
 
 After you complete the level, there is a short animation in which Donkey Kong takes Pauline and climbs to the next stage. Then there is a transition scene just like the first one indicating the height of the stage you are about to enter.
