@@ -2,7 +2,7 @@ The audios played in Donkey Kong are really simple and the same ones are repeate
 
 ### Music
 
-{{ 05.ogg | replace: "clip", "05" }}
+[How high can you get](files/Audios/05.ogg "How high can you get")
 
 [How high can you get?](file:///C:/Users/irene/Documents/GitHub/Project-1/Audios/05.ogg)
 
