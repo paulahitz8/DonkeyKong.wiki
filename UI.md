@@ -16,6 +16,8 @@
 6. Level the player is currently in.
 
 
+***
+
 
 
 By default, the arcade would be showing a pre-set run of the game to showcase how it works. Then, after inserting the coin we transition to the title screen for a brief moment to follow up with the introductory scene.
