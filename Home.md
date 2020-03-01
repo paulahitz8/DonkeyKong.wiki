@@ -50,7 +50,7 @@ Donkey Kong is an arcade platform video game created by Nintendo in 1981. It is 
 ## *Team photo*
 
 <p align="center">
-  <img width="232" heigh="276" src="https://github.com/paulahitz8/DonkeyKong/blob/master/Images%20used/IMG_20190912_112920.jpg">
+  <img width="212" heigh="256" src="https://github.com/paulahitz8/DonkeyKong/blob/master/Images%20used/IMG_20190912_112920.jpg">
 </p>
 
 <p align="center">
