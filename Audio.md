@@ -19,7 +19,7 @@ Click [here](https://github.com/paulahitz8/DonkeyKong/tree/master/Audios) to acc
 [Stage 2](https://github.com/paulahitz8/DonkeyKong/blob/master/Audios/09%20Stage%202%20BGM.ogg)
 
 <p align="center">
-  <img width="224" height="236" src="https://www.classicgaming.cc/classics/donkey-kong/images/donkey-kong-arcade-screen-piefactory.jpg">
+  <img width="224" height="256" src="https://www.mariowiki.com/images/c/cc/50m_3.png">
 </p>
 
 [Stage 4](https://github.com/paulahitz8/DonkeyKong/blob/master/Audios/10%20Stage%204%20BGM.ogg)
