@@ -1,6 +1,6 @@
 ## *1. Genre, similar games and market positioning*
 
-Donkey Kong is a platform game in which the player controls a character named Mario. This was the first time Mario was displayed on a screen, by the name of Jumpman, and from there his and his antagonists (Donkey Kong) career skyrocketed. They both became heroes eventually. Donkey Kong 1981 settled the ground for every platforming game made from then on, so this game is considered one of the classics and very important in video game history.
+Donkey Kong is a platform game that allows the player to control a character named Mario. This was the first time Mario was displayed on a screen, by the name of Jumpman, and from there his and his antagonists (Donkey Kong) career skyrocketed. They both became heroes eventually. Donkey Kong 1981 settled the ground for every platforming game made from then on, so this game is considered one of the classics and very important in video game history.
 
 Because of this, there are many similar games like Don Doko Don (1989) or Aldo’s Adventure (1987), which were heavily inspired on Donkey Kong. One could consider that every platforming game made has it's roots in Donkey Kong.
 
@@ -12,15 +12,15 @@ Commercially, Donkey Kong had a moderate success in Japan, but was a massive hit
 
 About technical specifications, the game uses a Z80 @3.072 MHz CPU, which was one of the most successful micro processors on the market, launched in July 1976 and popularized through computers like Amstrad CPC computers or the Sinclair ZX Spectrum. 
 
-The game is displayed in a Raster monitor (vertical, 224 x 256 resolution, 256 out of 768 colors), which means that it worked with vectors to display computer graphics, it was very popular until the 1980s.
+The game is displayed in a Raster monitor (vertical, 224 x 256 resolution, 256 out of 768 colors), which means that it worked with vectors to display computer graphics, it was very popular until the 1980s decade.
 
-The hardware has the memory capacity for displaying 128 foreground sprites at 16x16 pixels each and 256 background tiles at 8x8 pixels each. Mario and all moving objects use single sprites, the taller Pauline uses two sprites, and the larger Donkey Kong uses six sprites.The character set, scoreboard, upper HUD display, and font are almost identical to Radar Scope, with palette differences.
+The hardware has the memory capacity for displaying 128 foreground sprites at 16x16 pixels each and 256 background tiles at 8x8 pixels each. Mario and all moving objects used single sprites, Pauline was taller, so she needed two sprites,and Donkey Kong was even bigger, so he needed six sprites. Since this game used alomst exactly the same hardware and software as a previous game (Radar Scope) the character set, scoreboard, upper HUD display, and font were almost identical to said game, with palette differences.
 
 
 
 ## *3. History of the game*
 
-Nintendo had been trying to get popular in America, but all efforts hadn’t come to anything, like Space Radar, a game that left Nintendo with many copies unsold.
+Nintendo had been trying to get popular in America, but all efforts hadn’t come to anything, like Radar Scope, a game that left Nintendo with many copies unsold.
 To to do something with them, the company's president, Hiroshi Yamauchi, thought of turning them into something new, keeping the same hardware and software. They wanted to “reuse” all of them for another game. He put Shigeru Miyamoto to it and appointed Nintendo chief engineer Gunpei Yokoi to oversee the project. Nintendo's game development budget was $ 100,000.
 
 At the time, Nintendo was trying to get licence for Popeye, but failed. They took the opportunity to create new characters that could then be marketed and used in later games. Miyamoto came up with a love triangle between a gorilla, a carpenter, and a girl that was similar to the romantic plot from Popeye . Miyamoto decided that one of the characters would be an ape, which he said was "nothing too evil or repulsive", and said ape would be the pet of the main character, "a funny, hang-loose kind of guy”.
