@@ -2,11 +2,7 @@ The audios played in Donkey Kong are really simple and the same ones are repeate
 
 ### Music
 
-<audio controls>
-  <source src="Project-1/Audios/05.ogg" type="audio/ogg">
-</audio>
 [How high can you get?](file:///C:/Users/irene/Documents/GitHub/Project-1/Audios/05.ogg)
-
 
 ![How high can you get](https://xtremeretro.com/wp-content/uploads/2017/09/Donkey-Kong-Ikegami-Tsushinki-Nintendo-Arcade-Coin-Op-1981-Xtreme-Retro-1.png)
 
