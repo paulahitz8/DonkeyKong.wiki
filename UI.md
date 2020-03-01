@@ -20,18 +20,30 @@
 
 By default, the arcade would be showing a pre-set run of the game to showcase how it works. Then, after inserting the coin we transition to the title screen for a brief moment to follow up with the introductory scene.
 
-![Title screen](https://lh3.googleusercontent.com/eULCoDDuphc2PtHZuo1gfxmjJ46FRmk56_v-jrUS99_92jJsabF6r89_2YlZ8BrUgN2kCELvqdFNfSTzKYWxJAABDnxJzMnGMEx05kc-dKNaWjcSond_cP56-rLAKkkEmx7tW1k)
+
+<p align="center">
+  <img width="224" height="256" src="https://lh3.googleusercontent.com/eULCoDDuphc2PtHZuo1gfxmjJ46FRmk56_v-jrUS99_92jJsabF6r89_2YlZ8BrUgN2kCELvqdFNfSTzKYWxJAABDnxJzMnGMEx05kc-dKNaWjcSond_cP56-rLAKkkEmx7tW1k">
+</p>
 
 
 This introductory scene sets up the first stage with Donkey Kong climbing to the top of the construction with Pauline and breaking both the platforms and the stairs used by him. 
 
-![](https://lh5.googleusercontent.com/HDyCBV8hsq4fxNDiJlErhCnyO9ci9UnH8_4tXh7LCSvI5q3kImhwp03g3dJsXwrRmAb2GHb1mLr7JSuEDPHU5b_0msrY0cPz7DdLaw) ![](https://lh3.googleusercontent.com/kodR-wyICopJVvF1EQBsbwfw-M9TSbGbk0vlz12K3uR11WlYG_V_D3ef27kZuXfILEz10WzBYdfy92UC7-J9pArU_Wr-Lm1NsIfUaw)
+
+<p align="center">
+  <img width="224" height="256" src="https://lh5.googleusercontent.com/HDyCBV8hsq4fxNDiJlErhCnyO9ci9UnH8_4tXh7LCSvI5q3kImhwp03g3dJsXwrRmAb2GHb1mLr7JSuEDPHU5b_0msrY0cPz7DdLaw">
+</p>
+
+
+<p align="center">
+  <img width="224" height="256" src="https://lh3.googleusercontent.com/kodR-wyICopJVvF1EQBsbwfw-M9TSbGbk0vlz12K3uR11WlYG_V_D3ef27kZuXfILEz10WzBYdfy92UC7-J9pArU_Wr-Lm1NsIfUaw">
+</p>
 
 
 Once the introduction is finished, the game briefly shows this screen displaying the level. In this game each level is differentiated by how high you are, hence this first level being 25 metres.
 
-![](https://lh3.googleusercontent.com/CBuSb5F5EuDSAXUynU80ke8xyW--b3iPGZNjfgStSkdl9YUouZdpejykfv8XErE9dSWUB3RNntk_rnDg-4CqRmCD261IybBQ9kpyPw)
-
+<p align="center">
+  <img width="224" height="256" src="https://lh3.googleusercontent.com/CBuSb5F5EuDSAXUynU80ke8xyW--b3iPGZNjfgStSkdl9YUouZdpejykfv8XErE9dSWUB3RNntk_rnDg-4CqRmCD261IybBQ9kpyPw">
+</p>
 
 It is now when the first level begins and your HUD is now in place, displaying the number of lives left, your score and your current bonus score, which slowly decays with time.
 
