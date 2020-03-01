@@ -1,12 +1,16 @@
 ## *1. Genre, similar games and market positioning*
 
-Donkey Kong is a platform game in which the player controls a character named Mario. There are many similar games (it has been said that it was the first platform game ever, which means that it inspired every platform game made from then on), like Don Doko Don (1989) or Aldo’s Adventure (1987), which was heavily inspired on Donkey Kong. Donkey Kong succeeded commercially in Japan, but, most of all, it became extremely popular in the United States and Canada. The game's initial 2,000 units sold, and more orders were made. Arakawa began manufacturing the electronic components in Redmond because waiting for shipments from Japan was taking too long. By October, Donkey Kong was selling 4,000 units a month, and by late June 1982, Nintendo had sold 60,000 Donkey Kong machines overall and earned $180 million.
+Donkey Kong is a platform game in which the player controls a character named Mario. This was the first time Mario was displayed on a screen, by the name of Jumpman, and from there his and his antagonists (Donkey Kong) career skyrocketed. They both became heroes eventually. Donkey Kong 1981 settled the ground for every platforming game made from then on, so this game is considered one of the classics and very important in video game history.
+Because of this, there are many similar games like Don Doko Don (1989) or Aldo’s Adventure (1987), which were heavily inspired on Donkey Kong. One could consider that every platforming game made has it's roots in Donkey Kong.
+Commercially, Donkey Kong had a moderate success in Japan, but was a massive hit in the United States and Canada. Units got sold so fast that after the 2000 initial units were sold as well as every new order they made for more, Arakawa began manufacturing the electronic components themselves, in Redmond, because the orders took too long for the amount of demand. By October, Donkey Kong was selling 4,000 units a month, and by late June 1982, Nintendo had sold 60,000 Donkey Kong machines overall and had made $180 million.
 
 
 
 ## *2. Technical profile*
 
-About technical specifications, the game uses a Z80 @3.072 MHz CPU, and is displayed in a Raster monitor (vertical, 224 x 256 resolution, 256 out of 768 colors). The hardware has the memory capacity for displaying 128 foreground sprites at 16x16 pixels each and 256 background tiles at 8x8 pixels each. Mario and all moving objects use single sprites, the taller Pauline uses two sprites, and the larger Donkey Kong uses six sprites.The character set, scoreboard, upper HUD display, and font are almost identical to Radar Scope, with palette differences.
+About technical specifications, the game uses a Z80 @3.072 MHz CPU, which was one of the most successful micro processors on the market, launched in July 1976 and popularized through computers like Amstrad CPC computers or the Sinclair ZX Spectrum. 
+The game is displayed in a Raster monitor (vertical, 224 x 256 resolution, 256 out of 768 colors), which means that it worked with vectors to display computer graphics, it was very popular until the 1980s.
+The hardware has the memory capacity for displaying 128 foreground sprites at 16x16 pixels each and 256 background tiles at 8x8 pixels each. Mario and all moving objects use single sprites, the taller Pauline uses two sprites, and the larger Donkey Kong uses six sprites.The character set, scoreboard, upper HUD display, and font are almost identical to Radar Scope, with palette differences.
 
 
 
