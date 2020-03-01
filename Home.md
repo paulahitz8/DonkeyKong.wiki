@@ -1,7 +1,5 @@
 # ***Delete Teemo*'s Project 1: Donkey Kong**
 
-[Our logo]
-
 
 ***
 
@@ -28,6 +26,9 @@ Donkey Kong is an arcade platform video game created by Nintendo in 1981. It is 
 * Adrià Belmonte ([croaco](https://github.com/croaco)): UI
 
 * Irene Hernández ([ihedud](https://github.com/ihedud)): Audio
+<p align="center">
+  <img width="695" height="230# " src="https://mail.google.com/mail/u/0/?ui=2&view=btop&ver=1nj101dboqm98#attid%253Datt_170976eb89b9d95f_0.1_170976e8991db15a48b1">
+</p>
 
 
 
