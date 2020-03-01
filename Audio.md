@@ -13,7 +13,7 @@ Click [here](https://github.com/paulahitz8/DonkeyKong/tree/master/Audios) to acc
 [Stage 1](https://github.com/paulahitz8/DonkeyKong/blob/master/Audios/06%20Stage%201%20BGM.ogg)
 
 <p align="center">
-  <img width="224" height="236" src="https://upload.wikimedia.org/wikipedia/en/thumb/3/3f/Donkey_Kong_NES_Screenshot.png/200px-Donkey_Kong_NES_Screenshot.png">
+  <img width="224" height="256" src="https://www.mariowiki.com/images/b/bd/Donkey_Kong_arcade_25m.png">
 </p>
 
 [Stage 2](https://github.com/paulahitz8/DonkeyKong/blob/master/Audios/09%20Stage%202%20BGM.ogg)
