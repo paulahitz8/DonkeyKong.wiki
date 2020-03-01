@@ -2,3 +2,7 @@
 
 
 ![How high can you get](https://xtremeretro.com/wp-content/uploads/2017/09/Donkey-Kong-Ikegami-Tsushinki-Nintendo-Arcade-Coin-Op-1981-Xtreme-Retro-1.png)
+
+Stage 1
+
+![Stage 1](https://upload.wikimedia.org/wikipedia/en/thumb/3/3f/Donkey_Kong_NES_Screenshot.png/200px-Donkey_Kong_NES_Screenshot.png)
