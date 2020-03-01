@@ -2,6 +2,7 @@ The audios played in Donkey Kong are really simple and the same ones are repeate
 
 ### Music
 
+{{ site.data.snip.ogg | replace: "clip", "05" }}
 
 [How high can you get?](file:///C:/Users/irene/Documents/GitHub/Project-1/Audios/05.ogg)
 
