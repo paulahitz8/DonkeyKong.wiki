@@ -25,7 +25,7 @@ Click [here](https://github.com/paulahitz8/DonkeyKong/tree/master/Audios) to acc
 [Stage 4](https://github.com/paulahitz8/DonkeyKong/blob/master/Audios/10%20Stage%204%20BGM.ogg)
 
 <p align="center">
-  <img width="224" height="236" src="https://i.ytimg.com/vi/bHWdopIIGzQ/maxresdefault.jpg">
+  <img width="224" height="256" src="https://www.mariowiki.com/images/3/3a/100m.png">
 </p>
 
 
