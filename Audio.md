@@ -3,7 +3,7 @@ The audios played in Donkey Kong are really simple and the same ones are repeate
 ### Music
 
 <audio controls>
-  <source src="Audios/05.ogg" type="audio/ogg">
+  <source src="Project-1/Audios/05.ogg" type="audio/ogg">
 </audio>
 [How high can you get?](file:///C:/Users/irene/Documents/GitHub/Project-1/Audios/05%20How%20High%20Can%20You%20Get.ogg)
 
