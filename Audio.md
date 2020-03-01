@@ -31,7 +31,10 @@ Click [here](https://github.com/paulahitz8/DonkeyKong/tree/master/Audios) to acc
 
 [Ending](https://github.com/paulahitz8/DonkeyKong/blob/master/Audios/12%20Ending.ogg)
 
-![Ending](https://lh3.googleusercontent.com/proxy/fWdZ3qmG13KHKZTM2_BPOOkKx9vSjHftdFFmczh0iN3jbVEc6jxwO1zFJaO1S3479589A7nwyzH_P53MEXENC1l9Cr9H)
+<p align="center">
+  <img width="224" height="256" src="https://lh3.googleusercontent.com/proxy/fWdZ3qmG13KHKZTM2_BPOOkKx9vSjHftdFFmczh0iN3jbVEc6jxwO1zFJaO1S3479589A7nwyzH_P53MEXENC1l9Cr9H">
+</p>
+
 
 ### Effects
 
