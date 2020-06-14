@@ -51,7 +51,8 @@
 
 <p align="center">
   <img width= "1633" heigh="1224"
-src="https://github.com/paulahitz8/DonkeyKong/blob/master/Images%20used/TeamPhotoFinalM.png"
+src="https://github.com/paulahitz8/DonkeyKong/Wiki/Images used/TeamPhotoFinalM.png">
+
 </p>
 
 <p align="center">
